@@ -1,6 +1,6 @@
 cask "notel" do
-  version "1.3.4"
-  sha256 "5221c3ab914b6aa1f1b748a602d64c8a0c9397af12349605f82d54acf0ca41be"
+  version "1.4.0"
+  sha256 "eeb8d071f59f88003d35164992ad15d7854258bfa208e1e3147347a28530b846"
 
   url "https://github.com/macprotips/notel-updates/releases/download/v#{version}/Notel.dmg"
   name "Notel"
